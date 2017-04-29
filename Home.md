@@ -4,7 +4,11 @@
 ### Required packages:
 
 #### Dev packages
-sudo apt-get install libqt5serialport5-dev 
+`sudo apt-get install libqt5serialport5-dev` 
+
+1. http://stackoverflow.com/questions/34918115/getting-no-qmlscene-installed-warning-in-qt-creator-on-ubuntu
+
+`sudo apt-get install qtdeclarative5-dev`
 
 #### Production packages
 sudo apt-get install libqt5serialport5
