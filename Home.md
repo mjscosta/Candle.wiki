@@ -3,8 +3,11 @@
 
 ### Required packages:
 
+#### Dev packages
 sudo apt-get install libqt5serialport5-dev 
-# non dev package - libqt5serialport5
+
+#### Production packages
+sudo apt-get install libqt5serialport5
 
 ### Issues with Qt:
 
